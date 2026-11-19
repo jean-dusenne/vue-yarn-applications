@@ -1,4 +1,41 @@
 {
   "name": "yarn-modules-packages",
-  "packageManager": "yarn@4.12.0"
+  "private": true,
+  "packageManager": "yarn@4.12.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces foreach -A --parallel run build",
+    "lint": "yarn workspaces foreach -A --parallel run lint",
+    "test:unit": "yarn workspaces foreach -A --parallel run test:unit --run",
+    "type-check": "yarn workspaces foreach -A --parallel run type-check"
+  },
+  "devDependencies": {
+    "@playwright/test": "catalog:",
+    "@tsconfig/node24": "^24.0.5",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^24.13.4",
+    "@vitejs/plugin-vue": "^6.0.8",
+    "@vitest/eslint-plugin": "^1.6.27",
+    "@vue/compiler-dom": "^3.5.42",
+    "@vue/eslint-config-typescript": "^14.9.0",
+    "@vue/test-utils": "^2.5.0",
+    "@vue/tsconfig": "^0.9.1",
+    "eslint": "catalog:",
+    "eslint-plugin-oxlint": "~1.82.0",
+    "eslint-plugin-playwright": "^2.12.0",
+    "eslint-plugin-vue": "~10.11.0",
+    "jiti": "^2.7.0",
+    "jsdom": "^30.0.1",
+    "npm-run-all2": "catalog:",
+    "oxlint": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plugin-vue-devtools": "^8.2.1",
+    "vitest": "catalog:",
+    "vue": "catalog:",
+    "vue-eslint-parser": "^10.4.1",
+    "vue-tsc": "catalog:"
+  }
 }
