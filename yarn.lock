@@ -3733,6 +3733,7 @@ __metadata:
     oxlint: "catalog:"
     pinia: "catalog:"
     refill: "workspace:*"
+    shared: "workspace:*"
     stock: "workspace:*"
     typescript: "catalog:"
     vite: "catalog:"
@@ -3863,6 +3864,7 @@ __metadata:
     npm-run-all2: "catalog:"
     oxlint: "catalog:"
     pinia: "catalog:"
+    shared: "workspace:*"
     typescript: "catalog:"
     vite: "catalog:"
     vitest: "catalog:"
@@ -3997,6 +3999,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"shared@workspace:*, shared@workspace:packages/shared":
+  version: 0.0.0-use.local
+  resolution: "shared@workspace:packages/shared"
+  dependencies:
+    typescript: "catalog:"
+    vue: "catalog:"
+    vue-tsc: "catalog:"
+  peerDependencies:
+    vue: "*"
+  languageName: unknown
+  linkType: soft
+
 "shebang-command@npm:^2.0.0":
   version: 2.0.0
   resolution: "shebang-command@npm:2.0.0"
@@ -4070,6 +4084,7 @@ __metadata:
     npm-run-all2: "catalog:"
     oxlint: "catalog:"
     pinia: "catalog:"
+    shared: "workspace:*"
     typescript: "catalog:"
     vite: "catalog:"
     vitest: "catalog:"

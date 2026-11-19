@@ -3,7 +3,8 @@
   "private": true,
   "packageManager": "yarn@4.12.0",
   "workspaces": [
-    "apps/*"
+    "apps/*",
+    "packages/*"
   ],
   "scripts": {
     "build": "yarn workspaces foreach -A --parallel run build",

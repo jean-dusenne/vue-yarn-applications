@@ -22,6 +22,7 @@
     "@vue/devtools-api": "catalog:",
     "axios": "catalog:",
     "pinia": "catalog:",
+    "shared": "workspace:*",
     "vue": "catalog:",
     "vue-router": "catalog:"
   },

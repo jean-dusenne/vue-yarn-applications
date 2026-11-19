@@ -20,6 +20,7 @@
     "axios": "catalog:",
     "pinia": "catalog:",
     "refill": "workspace:*",
+    "shared": "workspace:*",
     "stock": "workspace:*",
     "vue": "catalog:",
     "vue-router": "catalog:"
