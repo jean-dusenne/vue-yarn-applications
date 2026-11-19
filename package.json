@@ -7,12 +7,16 @@
     "packages/*"
   ],
   "scripts": {
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release:tag": "changeset tag",
     "build": "yarn workspaces foreach -A --parallel run build",
     "lint": "yarn workspaces foreach -A --parallel run lint",
     "test:unit": "yarn workspaces foreach -A --parallel run test:unit --run",
     "type-check": "yarn workspaces foreach -A --parallel run type-check"
   },
   "devDependencies": {
+    "@changesets/cli": "^3.0.3",
     "@playwright/test": "catalog:",
     "@tsconfig/node24": "^24.0.5",
     "@types/jsdom": "^30.0.0",
