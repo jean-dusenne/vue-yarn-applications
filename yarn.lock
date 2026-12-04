@@ -6000,11 +6000,13 @@ __metadata:
   resolution: "shared@workspace:packages/shared"
   dependencies:
     "@mozaic-ds/vue": "catalog:"
+    pinia: "catalog:"
     typescript: "catalog:"
     vue: "catalog:"
     vue-tsc: "catalog:"
   peerDependencies:
     "@mozaic-ds/vue": "*"
+    pinia: "*"
     vue: "*"
   languageName: unknown
   linkType: soft

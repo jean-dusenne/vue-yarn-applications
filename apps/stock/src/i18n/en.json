@@ -3,7 +3,8 @@
     "home": {
       "title": "Welcome to the stock app",
       "today": "Today: {date}",
-      "goToAbout": "Go to About stock"
+      "goToAbout": "Go to About stock",
+      "sharedCounter": "Shared counter: {count}"
     },
     "about": {
       "title": "About the stock app",

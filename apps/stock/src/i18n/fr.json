@@ -3,7 +3,8 @@
     "home": {
       "title": "Bienvenue dans l'app stock",
       "today": "Aujourd'hui : {date}",
-      "goToAbout": "Aller à À propos stock"
+      "goToAbout": "Aller à À propos stock",
+      "sharedCounter": "Compteur partagé : {count}"
     },
     "about": {
       "title": "À propos de l'app stock",

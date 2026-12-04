@@ -11,10 +11,12 @@
   },
   "peerDependencies": {
     "@mozaic-ds/vue": "*",
+    "pinia": "*",
     "vue": "*"
   },
   "devDependencies": {
     "@mozaic-ds/vue": "catalog:",
+    "pinia": "catalog:",
     "typescript": "catalog:",
     "vue": "catalog:",
     "vue-tsc": "catalog:"

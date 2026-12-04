@@ -3,7 +3,9 @@
     "home": {
       "title": "Bienvenue dans l'app refill",
       "today": "Aujourd'hui : {date}",
-      "goToAbout": "Aller à À propos refill"
+      "goToAbout": "Aller à À propos refill",
+      "sharedCounter": "Compteur partagé : {count}",
+      "counter": "Compteur refill : {count}"
     },
     "about": {
       "title": "À propos de l'app refill",
