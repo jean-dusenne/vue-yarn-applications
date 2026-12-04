@@ -10,9 +10,11 @@
     "type-check": "vue-tsc --noEmit -p tsconfig.json"
   },
   "peerDependencies": {
+    "@mozaic-ds/vue": "*",
     "vue": "*"
   },
   "devDependencies": {
+    "@mozaic-ds/vue": "catalog:",
     "typescript": "catalog:",
     "vue": "catalog:",
     "vue-tsc": "catalog:"

@@ -1,9 +1,13 @@
 <script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+import { MButton } from '@mozaic-ds/vue'
+import { useRouter } from 'vue-router'
+
+const router = useRouter()
 </script>
 
 <template>
   <main>
-    <TheWelcome />
+    <h2>Welcome to the stock app</h2>
+    <MButton size="s" @click="router.push({ name: 'stock.about' })">Go to About stock</MButton>
   </main>
 </template>

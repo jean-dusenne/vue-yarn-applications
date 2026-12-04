@@ -1,9 +1,13 @@
 <script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+import { MButton } from '@mozaic-ds/vue'
+import { useRouter } from 'vue-router'
+
+const router = useRouter()
 </script>
 
 <template>
   <main>
-    <TheWelcome />
+    <h2>Welcome to the refill app</h2>
+    <MButton size="s" @click="router.push({ name: 'refill.about' })">Go to About refill</MButton>
   </main>
 </template>

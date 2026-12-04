@@ -1,20 +1,11 @@
 <script setup lang="ts">
+import { MButton } from '@mozaic-ds/vue'
+
 defineProps<{
   label: string
 }>()
 </script>
 
 <template>
-  <button type="button" class="base-button">{{ label }}</button>
+  <MButton size="s" type="button">{{ label }}</MButton>
 </template>
-
-<style scoped>
-.base-button {
-  padding: 0.5rem 1rem;
-  border: 1px solid currentColor;
-  border-radius: 4px;
-  background: transparent;
-  color: inherit;
-  cursor: pointer;
-}
-</style>

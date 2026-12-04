@@ -16,6 +16,7 @@
     "lint:eslint": "eslint . --fix --cache"
   },
   "dependencies": {
+    "@mozaic-ds/vue": "catalog:",
     "@vue/devtools-api": "catalog:",
     "axios": "catalog:",
     "pinia": "catalog:",
