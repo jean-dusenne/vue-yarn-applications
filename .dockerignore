@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+.git
+.github
+.vscode
+.changeset
+.yarn/install-state.gz
+Dockerfile
+.dockerignore
+*.md

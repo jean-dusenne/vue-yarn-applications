@@ -5,6 +5,7 @@ Yarn 4 monorepo (workspaces) with three Vue 3 apps and a shared package:
 - `apps/portal`: main app, embeds the code of `stock`, `refill` and `shared`
 - `apps/stock`, `apps/refill`: standalone apps
 - `packages/shared`: shared code
+- `packages/server`: static Fastify server used by the Docker images
 
 ## Prerequisites
 
@@ -44,6 +45,19 @@ yarn lint
 yarn test:unit
 yarn type-check
 ```
+
+## Docker
+
+One `Dockerfile` builds any app of `apps/` (build arg `APP`, default `portal`) and serves it with a small Fastify server (`packages/server`, SPA fallback, port 3000, `PORT` overrides) on a distroless Node image:
+
+```sh
+docker build --build-arg APP=portal -t vue-apps:portal .
+docker build --build-arg APP=stock -t vue-apps:stock .
+docker build --build-arg APP=refill -t vue-apps:refill .
+docker run --rm -p 3000:3000 vue-apps:stock
+```
+
+An unknown `APP` fails the build. Behind a TLS-intercepting proxy, put the CA in `docker/certs/ca.pem` (git-ignored).
 
 ## Versions and changelogs
 
