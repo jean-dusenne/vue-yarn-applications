@@ -22,6 +22,7 @@
     "@mozaic-ds/vue": "catalog:",
     "@vue/devtools-api": "catalog:",
     "axios": "catalog:",
+    "dayjs": "1.11.13",
     "pinia": "catalog:",
     "shared": "workspace:*",
     "vue": "catalog:",

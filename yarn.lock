@@ -3480,6 +3480,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"dayjs@npm:1.10.8":
+  version: 1.10.8
+  resolution: "dayjs@npm:1.10.8"
+  checksum: 10c0/b2c515f730632a7e6ee2bcec73a18f885fbfb03dbaf27028a19d62508c3d980d130308ae5ad68bb6ce708b7a37d9ebedf22fb637b4b2aa9d72efbe1bc81e5203
+  languageName: node
+  linkType: hard
+
+"dayjs@npm:1.11.13":
+  version: 1.11.13
+  resolution: "dayjs@npm:1.11.13"
+  checksum: 10c0/a3caf6ac8363c7dade9d1ee797848ddcf25c1ace68d9fe8678ecf8ba0675825430de5d793672ec87b24a69bf04a1544b176547b2539982275d5542a7955f35b7
+  languageName: node
+  linkType: hard
+
 "debug@npm:4, debug@npm:^4.1.0, debug@npm:^4.3.1, debug@npm:^4.3.2, debug@npm:^4.4.0, debug@npm:^4.4.3":
   version: 4.4.3
   resolution: "debug@npm:4.4.3"
@@ -5372,6 +5386,7 @@ __metadata:
     "@playwright/test": "catalog:"
     "@vue/devtools-api": "catalog:"
     axios: "catalog:"
+    dayjs: "npm:1.11.13"
     eslint: "catalog:"
     npm-run-all2: "catalog:"
     oxlint: "catalog:"
@@ -5609,6 +5624,7 @@ __metadata:
     "@playwright/test": "catalog:"
     "@vue/devtools-api": "catalog:"
     axios: "catalog:"
+    dayjs: "npm:1.10.8"
     eslint: "catalog:"
     npm-run-all2: "catalog:"
     oxlint: "catalog:"
