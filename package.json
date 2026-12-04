@@ -18,9 +18,9 @@
   "devDependencies": {
     "@changesets/cli": "^3.0.3",
     "@playwright/test": "catalog:",
-    "@tsconfig/node24": "^24.0.5",
+    "@tsconfig/node26": "^26.0.2",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "^24.13.4",
+    "@types/node": "^26.6.10",
     "@vitejs/plugin-vue": "^6.0.8",
     "@vitest/eslint-plugin": "^1.6.27",
     "@vue/compiler-dom": "^3.5.42",

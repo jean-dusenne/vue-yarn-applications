@@ -1,5 +1,50 @@
 # yarn-modules-packages
 
+Yarn 4 monorepo (workspaces) with three Vue 3 apps and a shared package:
+
+- `apps/portal`: main app, embeds the code of `stock`, `refill` and `shared`
+- `apps/stock`, `apps/refill`: standalone apps
+- `packages/shared`: shared code
+
+## Prerequisites
+
+- Node.js 26 (`nvm use` reads `.nvmrc`)
+- Yarn 4 (`corepack enable` activates the version pinned in `package.json`)
+
+## Install
+
+```sh
+yarn install
+```
+
+## Run an app
+
+From the repository root, use `yarn workspace <name> <script>`:
+
+```sh
+yarn workspace portal dev
+yarn workspace stock dev
+yarn workspace refill dev
+```
+
+Each command starts a Vite dev server (default port 5173; Vite picks the next free port if it is taken, so apps can run side by side in separate terminals). The URL is printed in the terminal.
+
+Other per-app scripts: `build`, `preview` (serve the build), `test:unit`, `test:e2e`, `lint`, `type-check`.
+
+```sh
+yarn workspace portal build
+yarn workspace portal preview
+```
+
+## Run on all workspaces
+
+```sh
+yarn build
+yarn lint
+yarn test:unit
+yarn type-check
+```
+
 ## Versions and changelogs
 
 Each package (`stock`, `refill`, `portal`, `shared`) has its own version and its own `CHANGELOG.md`, managed with [Changesets](https://github.com/changesets/changesets).
