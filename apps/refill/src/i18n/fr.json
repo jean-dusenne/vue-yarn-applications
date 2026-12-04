@@ -1,0 +1,23 @@
+{
+  "refill": {
+    "home": {
+      "title": "Bienvenue dans l'app refill",
+      "today": "Aujourd'hui : {date}",
+      "goToAbout": "Aller à À propos refill"
+    },
+    "about": {
+      "title": "À propos de l'app refill",
+      "back": "Retour"
+    },
+    "app": {
+      "title": "App refill",
+      "nav": {
+        "home": "Accueil",
+        "about": "À propos"
+      }
+    },
+    "hello": {
+      "intro": "Vous avez créé un projet avec {vite} + {vue}. Et maintenant ?"
+    }
+  }
+}

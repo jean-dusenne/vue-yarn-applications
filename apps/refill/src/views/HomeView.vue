@@ -2,20 +2,22 @@
 import { MButton, MStatusNotification } from '@mozaic-ds/vue'
 import { useRouter } from 'vue-router'
 import dayjs from 'dayjs'
+import { useI18n } from 'vue-i18n'
 
 const router = useRouter()
+const { t } = useI18n()
 const today = dayjs().format('YYYY-MM-DD')
 </script>
 
 <template>
   <main>
-    <h2>Welcome to the refill app</h2>
+    <h2>{{ t('refill.home.title') }}</h2>
     <MStatusNotification
       status="info"
       title="dayjs 1.11.13"
-      :description="`Today: ${today}`"
+      :description="t('refill.home.today', { date: today })"
     />
-    <MButton size="s" @click="router.push({ name: 'refill.about' })">Go to About refill</MButton>
+    <MButton size="s" @click="router.push({ name: 'refill.about' })">{{ t('refill.home.goToAbout') }}</MButton>
   </main>
 </template>
 

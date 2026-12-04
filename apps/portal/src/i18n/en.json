@@ -1,0 +1,19 @@
+{
+  "portal": {
+    "app": {
+      "title": "You did it!",
+      "nav": {
+        "home": "Home",
+        "stock": "Stock",
+        "refill": "Refill"
+      }
+    },
+    "home": {
+      "hide": "Hide welcome",
+      "show": "Show welcome"
+    },
+    "hello": {
+      "intro": "You’ve successfully created a project with {vite} + {vue}. What's next?"
+    }
+  }
+}

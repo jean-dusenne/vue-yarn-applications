@@ -1,0 +1,23 @@
+{
+  "stock": {
+    "home": {
+      "title": "Welcome to the stock app",
+      "today": "Today: {date}",
+      "goToAbout": "Go to About stock"
+    },
+    "about": {
+      "title": "About the stock app",
+      "back": "Back"
+    },
+    "app": {
+      "title": "Stock app",
+      "nav": {
+        "home": "Home",
+        "about": "About"
+      }
+    },
+    "hello": {
+      "intro": "You’ve successfully created a project with {vite} + {vue}. What's next?"
+    }
+  }
+}

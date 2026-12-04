@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "exports": {
-    "./routes": "./src/routes.ts"
+    "./routes": "./src/routes.ts",
+    "./messages": "./src/i18n/messages.ts"
   },
   "scripts": {
     "dev": "vite",
@@ -26,6 +27,7 @@
     "pinia": "catalog:",
     "shared": "workspace:*",
     "vue": "catalog:",
+    "vue-i18n": "catalog:",
     "vue-router": "catalog:"
   },
   "devDependencies": {

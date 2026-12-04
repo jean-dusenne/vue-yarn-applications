@@ -24,6 +24,7 @@
     "shared": "workspace:*",
     "stock": "workspace:*",
     "vue": "catalog:",
+    "vue-i18n": "catalog:",
     "vue-router": "catalog:"
   },
   "devDependencies": {

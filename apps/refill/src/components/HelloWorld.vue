@@ -7,11 +7,14 @@ defineProps<{
 <template>
   <div class="greetings">
     <h1 class="green">{{ msg }}</h1>
-    <h3>
-      You’ve successfully created a project with
-      <a href="https://vite.dev/" target="_blank" rel="noopener">Vite</a> +
-      <a href="https://vuejs.org/" target="_blank" rel="noopener">Vue 3</a>. What's next?
-    </h3>
+    <i18n-t keypath="refill.hello.intro" tag="h3">
+      <template #vite>
+        <a href="https://vite.dev/" target="_blank" rel="noopener">Vite</a>
+      </template>
+      <template #vue>
+        <a href="https://vuejs.org/" target="_blank" rel="noopener">Vue 3</a>
+      </template>
+    </i18n-t>
   </div>
 </template>
 

@@ -1,0 +1,19 @@
+{
+  "portal": {
+    "app": {
+      "title": "Bravo !",
+      "nav": {
+        "home": "Accueil",
+        "stock": "Stock",
+        "refill": "Refill"
+      }
+    },
+    "home": {
+      "hide": "Masquer l'accueil",
+      "show": "Afficher l'accueil"
+    },
+    "hello": {
+      "intro": "Vous avez créé un projet avec {vite} + {vue}. Et maintenant ?"
+    }
+  }
+}

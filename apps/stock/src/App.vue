@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { RouterLink, RouterView } from 'vue-router'
+import { useI18n } from 'vue-i18n'
 import HelloWorld from './components/HelloWorld.vue'
+
+const { t } = useI18n()
 </script>
 
 <template>
@@ -8,11 +11,11 @@ import HelloWorld from './components/HelloWorld.vue'
     <img alt="Vue logo" class="logo" src="@/assets/logo.svg" width="125" height="125" />
 
     <div class="wrapper">
-      <HelloWorld msg="Stock app" />
+      <HelloWorld :msg="t('stock.app.title')" />
 
       <nav>
-        <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
+        <RouterLink to="/">{{ t('stock.app.nav.home') }}</RouterLink>
+        <RouterLink to="/about">{{ t('stock.app.nav.about') }}</RouterLink>
       </nav>
     </div>
   </header>

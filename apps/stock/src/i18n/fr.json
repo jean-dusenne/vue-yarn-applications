@@ -1,0 +1,23 @@
+{
+  "stock": {
+    "home": {
+      "title": "Bienvenue dans l'app stock",
+      "today": "Aujourd'hui : {date}",
+      "goToAbout": "Aller à À propos stock"
+    },
+    "about": {
+      "title": "À propos de l'app stock",
+      "back": "Retour"
+    },
+    "app": {
+      "title": "App stock",
+      "nav": {
+        "home": "Accueil",
+        "about": "À propos"
+      }
+    },
+    "hello": {
+      "intro": "Vous avez créé un projet avec {vite} + {vue}. Et maintenant ?"
+    }
+  }
+}

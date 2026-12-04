@@ -2,20 +2,22 @@
 import { MButton, MStatusNotification } from '@mozaic-ds/vue'
 import { useRouter } from 'vue-router'
 import dayjs from 'dayjs'
+import { useI18n } from 'vue-i18n'
 
 const router = useRouter()
+const { t } = useI18n()
 const today = dayjs().format('YYYY-MM-DD')
 </script>
 
 <template>
   <main>
-    <h2>Welcome to the stock app</h2>
+    <h2>{{ t('stock.home.title') }}</h2>
     <MStatusNotification
       status="info"
       title="dayjs 1.10.8"
-      :description="`Today: ${today}`"
+      :description="t('stock.home.today', { date: today })"
     />
-    <MButton size="s" @click="router.push({ name: 'stock.about' })">Go to About stock</MButton>
+    <MButton size="s" @click="router.push({ name: 'stock.about' })">{{ t('stock.home.goToAbout') }}</MButton>
   </main>
 </template>
 
