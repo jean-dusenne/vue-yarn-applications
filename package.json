@@ -10,10 +10,10 @@
     "changeset": "changeset",
     "version-packages": "changeset version",
     "release:tag": "changeset tag",
-    "build": "yarn workspaces foreach -A --parallel run build",
-    "lint": "yarn workspaces foreach -A --parallel run lint",
-    "test:unit": "yarn workspaces foreach -A --parallel run test:unit --run",
-    "type-check": "yarn workspaces foreach -A --parallel run type-check"
+    "build": "yarn workspaces foreach -A --exclude yarn-modules-packages --parallel run build",
+    "lint": "yarn workspaces foreach -A --exclude yarn-modules-packages --parallel run lint",
+    "test:unit": "yarn workspaces foreach -A --exclude yarn-modules-packages --parallel run test:unit --run",
+    "type-check": "yarn workspaces foreach -A --exclude yarn-modules-packages --parallel run type-check"
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",
@@ -29,6 +29,8 @@
     "@vue/test-utils": "^2.5.0",
     "@vue/tsconfig": "^0.9.1",
     "eslint": "catalog:",
+    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint-plugin-boundaries": "^7.4.4",
     "eslint-plugin-oxlint": "~1.82.0",
     "eslint-plugin-playwright": "^2.12.0",
     "eslint-plugin-vue": "~10.11.0",
