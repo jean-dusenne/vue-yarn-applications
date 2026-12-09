@@ -1,17 +1,10 @@
 import '@mozaic-ds/vue/style.css'
 import './assets/main.css'
 
-import { createApp } from 'vue'
-import { createPinia } from 'pinia'
+import { mountApp } from 'shared'
 
 import App from './App.vue'
 import router from './router'
 import { createAppI18n } from './i18n'
 
-const app = createApp(App)
-
-app.use(createPinia())
-app.use(router)
-app.use(createAppI18n())
-
-app.mount('#app')
+mountApp(App, [router, createAppI18n()])

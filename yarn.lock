@@ -6493,12 +6493,15 @@ __metadata:
     "@mozaic-ds/vue": "catalog:"
     pinia: "catalog:"
     typescript: "catalog:"
+    vite: "catalog:"
     vue: "catalog:"
+    vue-router: "catalog:"
     vue-tsc: "catalog:"
   peerDependencies:
     "@mozaic-ds/vue": "*"
     pinia: "*"
     vue: "*"
+    vue-router: "*"
   languageName: unknown
   linkType: soft
 

@@ -1,3 +1,6 @@
 export { default as BaseButton } from './components/BaseButton.vue'
 export { useToggle } from './composables/useToggle'
 export { useSharedCounterStore } from './stores/counter'
+export { default as AppShell } from './components/AppShell.vue'
+export { mountApp } from './app'
+export { createAppRouter } from './router'

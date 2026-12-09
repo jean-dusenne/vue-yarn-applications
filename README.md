@@ -63,7 +63,7 @@ Violations fail `yarn lint` (`boundaries/dependencies`).
 
 ### Shared code and stores
 
-`shared` exports `BaseButton` (wrapper of Mozaic `MButton`), `useToggle` and `useSharedCounterStore` (Pinia). `refill` also has its own local `useCounterStore`. Each running app has its own Pinia instance: `stock` and `refill` do not share the counter value when deployed separately, but they do inside `portal`.
+`shared` exports `BaseButton` (wrapper of Mozaic `MButton`), `useToggle`, `useSharedCounterStore` (Pinia), and the common app skeleton: `AppShell` (header, logo, nav, `RouterView`), `mountApp` (Pinia + plugins + mount) and `createAppRouter` (history router). Each app's `App.vue`, `main.ts` and `router/index.ts` only provide their own links, plugins and routes; `index.html` stays per app because Vite requires it at the app root. `refill` also has its own local `useCounterStore`. Each running app has its own Pinia instance: `stock` and `refill` do not share the counter value when deployed separately, but they do inside `portal`.
 
 ### Internationalisation
 
