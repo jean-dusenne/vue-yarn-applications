@@ -14,8 +14,8 @@ const { t } = useI18n()
       <HelloWorld :msg="t('stock.app.title')" />
 
       <nav>
-        <RouterLink to="/">{{ t('stock.app.nav.home') }}</RouterLink>
-        <RouterLink to="/about">{{ t('stock.app.nav.about') }}</RouterLink>
+        <RouterLink :to="{ name: 'stock.home' }">{{ t('stock.app.nav.home') }}</RouterLink>
+        <RouterLink :to="{ name: 'stock.about' }">{{ t('stock.app.nav.about') }}</RouterLink>
       </nav>
     </div>
   </header>
